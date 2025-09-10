@@ -4,14 +4,16 @@
   "private": true,
   "dependencies": {
     "cra-template": "1.2.0",
+    "firebase": "^12.1.0",
     "postcss-cli": "^11.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
+    "react-router-dom": "^5.2.0",
     "react-scripts": "5.0.1",
     "web-vitals": "^4.2.4"
   },
   "scripts": {
-    "build:css": "postcss src/css/main.css -o src/css/style.css",
+    "build:css": "postcss src/main.css -o src/style.css",
     "start": "npm run build:css &&  react-scripts start",
     "build": "npm run build:css &&  react-scripts build",
     "test": "react-scripts test",
